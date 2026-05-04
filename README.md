@@ -28,5 +28,3 @@ Système complet de gestion de vente et de stock réalisé avec **PHP** et **MyS
 3.  Configurer vos accès dans `connexion.php`.
 4.  Lancer le projet via `localhost/monsite`.
 
----
-*Projet réalisé par [Ton Nom/Scar6000]*
