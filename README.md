@@ -1,3 +1,4 @@
+<img width="949" height="437" alt="monsite" src="https://github.com/user-attachments/assets/a37050eb-2c7c-405e-9cfd-afcd9921f541" />
 # 🛒 Gestion-Magasin-PHP
 
 Système complet de gestion de vente et de stock réalisé avec **PHP** et **MySQL**. Ce projet permet de gérer les articles, les clients et de suivre l'historique des ventes en temps réel.
